@@ -1,0 +1,13 @@
+build/
+DerivedData/
+Payload/
+out/
+*.ipa
+*.xcactivitylog
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+.DS_Store
+Thumbs.db
+__pycache__/

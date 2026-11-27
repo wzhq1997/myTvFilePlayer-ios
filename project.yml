@@ -1,0 +1,54 @@
+name: myTvFilePlayer
+options:
+  bundleIdPrefix: com.wzhq
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "12.0"
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: "NO"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_BITCODE: "NO"
+    ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES: "YES"
+    CLANG_ENABLE_MODULES: "YES"
+    IPHONEOS_DEPLOYMENT_TARGET: "12.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+
+targets:
+  myTvFilePlayer:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources
+    settings:
+      base:
+        PRODUCT_NAME: myTvFilePlayer
+        PRODUCT_BUNDLE_IDENTIFIER: com.wzhq.tvfileplayer
+        INFOPLIST_FILE: Support/Info.plist
+        GENERATE_INFOPLIST_FILE: "NO"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - sdk: AVFoundation.framework
+      - sdk: UIKit.framework
+      - sdk: CoreMedia.framework
+
+schemes:
+  myTvFilePlayer:
+    build:
+      targets:
+        myTvFilePlayer: all
+    run:
+      config: Release
+    archive:
+      config: Release
+    profile:
+      config: Release
