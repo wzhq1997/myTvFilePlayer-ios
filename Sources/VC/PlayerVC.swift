@@ -67,9 +67,9 @@ final class PlayerVC: UIViewController,
         setupControls()
         setupGestures()
         setupListPanel()
-        NotificationCenter.default.addObserver(self, selector: #selector(onItemEnd),
+        NotificationCenter.default.addObserver(self, selector: #selector(onItemEnd(_:)),
                                                name: .AVPlayerItemDidPlayToEndTime, object: nil)
-        NotificationCenter.default.addObserver(self, selector: #selector(onItemFailed),
+        NotificationCenter.default.addObserver(self, selector: #selector(onItemFailed(_:)),
                                                name: .AVPlayerItemFailedToPlayToEndTime, object: nil)
         playAt(index, autoStart: false)
     }
