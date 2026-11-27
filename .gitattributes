@@ -1,0 +1,7 @@
+# iOS 项目统一用 LF：Windows 上 core.autocrlf 会把文件转成 CRLF，
+# 虽然 Swift/YAML 能容忍，但 storyboard 与脚本在 mac runner 上更容易出问题。
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ipa binary
